@@ -2,6 +2,7 @@
 description: "Use when coordinating IA-human collaboration at project level: ownership boundaries, decision flow, and documentation traceability."
 name: "Core Collaboration Governance"
 ---
+
 # Core Collaboration Governance
 
 ## Purpose
@@ -22,6 +23,7 @@ Provide a minimal governance layer for IA-human teamwork with low context cost.
 ## Escalation Triggers
 
 Escalate to human decision when:
+
 - Business rule trade-off exists.
 - Security/privacy impact is unclear.
 - Conflicting requirements appear between artifacts.

@@ -2,6 +2,7 @@
 description: "Use when starting a new project, when user says 'iniciemos proyecto', 'nuevo proyecto', or when PROJECT_STATE.md/SYSTEM_STATE.md is missing or empty. Guides full project onboarding from zero and selects monorepo vs multi-repo workflow."
 name: "Project Kickoff"
 ---
+
 # Project Kickoff
 
 ## Objetivo
@@ -62,13 +63,14 @@ Aplicar el workflow según tipo:
 
 Seleccionar template según topología:
 
-| Topología detectada | Archivo de estado a crear | Template fuente |
-|---|---|---|
-| Monorepo | `PROJECT_STATE.md` | `PROJECT_STATE.md` base o `.github/templates/repo-state-template.md` |
-| Multi-repo (orquestador) | `SYSTEM_STATE.md` | `.github/templates/system-state-template.md` |
-| Multi-repo (individual) | `PROJECT_STATE.md` | `.github/templates/repo-state-template.md` |
+| Topología detectada      | Archivo de estado a crear | Template fuente                                                      |
+| ------------------------ | ------------------------- | -------------------------------------------------------------------- |
+| Monorepo                 | `PROJECT_STATE.md`        | `PROJECT_STATE.md` base o `.github/templates/repo-state-template.md` |
+| Multi-repo (orquestador) | `SYSTEM_STATE.md`         | `.github/templates/system-state-template.md`                         |
+| Multi-repo (individual)  | `PROJECT_STATE.md`        | `.github/templates/repo-state-template.md`                           |
 
 Regla clave:
+
 - Si existe `SYSTEM_STATE.md`, es repositorio orquestador.
 - Si no existe `SYSTEM_STATE.md`, gestionar estado local con `PROJECT_STATE.md`.
 - Si es multi-repo individual, registrar en `PROJECT_STATE.md` la referencia al repo orquestador global (nombre + URL/ruta + owner + archivo de estado global).
@@ -76,6 +78,7 @@ Regla clave:
 ### Paso 5: Crear Estructura de Documentos
 
 Con las respuestas, crear o actualizar el archivo de estado seleccionado:
+
 - Llenar: nombre, descripción, owner/PO, fase actual = Kickoff.
 - Registrar metadatos de topología explícitos:
   - `repo_topology`: monorepo | multirepo
@@ -86,6 +89,7 @@ Con las respuestas, crear o actualizar el archivo de estado seleccionado:
   - Repo orquestador: "Registrar repos del sistema y dependencias cruzadas".
 
 Además, para multi-repo individual incluir un bloque de sincronización mínima:
+
 - `global_repo_name`
 - `global_repo_url_or_path`
 - `global_state_file` (normalmente `SYSTEM_STATE.md`)
@@ -103,16 +107,19 @@ docs/
 ### Paso 6: Iniciar AS-IS (si aplica)
 
 Usando `.github/templates/as-is-template.md` como base:
+
 - Poblar con lo que el usuario ya explicó.
 - Identificar secciones vacías y hacer preguntas específicas.
 - Máximo 8 preguntas por iteración.
 
 Nota:
+
 - En repo orquestador global no iniciar AS-IS de componente; iniciar consolidación de repos y dependencias.
 
 ### Paso 7: Activar Discovery
 
 Una vez AS-IS tiene un borrador con información suficiente:
+
 - Notificar al usuario que el AS-IS está listo para revisión.
 - Proponer siguiente paso: validar AS-IS y comenzar TO-BE.
 - Actualizar archivo de estado activo con fase = Discovery (o su equivalente en estado global).

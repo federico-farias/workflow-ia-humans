@@ -123,17 +123,17 @@ Frecuencia: diaria (stand-up) y retro por bloque.
 
 ## 3. Matriz De Decisiones: IA vs Humano
 
-| Tipo de tarea | IA | Dev Humano | PO/Humano |
-|---|:---:|:---:|:---:|
-| Analisis / Exploracion | Propone | Valida | Decide |
-| Reglas de negocio | Propone | Implementa | Decide |
-| Arquitectura tecnica | Propone | Colabora | Decide trade-off |
-| Codigo CRUD/helper | Scaffolding | Implementa | Revisa |
-| Codigo critico | Asiste | Lidera | Valida |
-| Testing unitario/integracion | Genera casos | Ejecuta | Acepta |
-| UAT | Asiste | Documenta | Valida |
-| Documentacion | Genera borrador | Revisa | Alinea |
-| Refactoring / deuda tecnica | Propone | Ejecuta | Prioriza |
+| Tipo de tarea                | IA              | Dev Humano | PO/Humano        |
+|------------------------------|:---------------:|:----------:|:----------------:|
+| Analisis / Exploracion       | Propone         | Valida     | Decide           |
+| Reglas de negocio            | Propone         | Implementa | Decide           |
+| Arquitectura tecnica         | Propone         | Colabora   | Decide trade-off |
+| Codigo CRUD/helper           | Scaffolding     | Implementa | Revisa           |
+| Codigo critico               | Asiste          | Lidera     | Valida           |
+| Testing unitario/integracion | Genera casos    | Ejecuta    | Acepta           |
+| UAT                          | Asiste          | Documenta  | Valida           |
+| Documentacion                | Genera borrador | Revisa     | Alinea           |
+| Refactoring / deuda tecnica  | Propone         | Ejecuta    | Prioriza         |
 
 ## 4. Instrucciones Operativas Para IA
 

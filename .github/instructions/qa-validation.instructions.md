@@ -2,6 +2,7 @@
 description: "Use when validating quality gates, acceptance criteria, and regression risk for delivery readiness."
 name: "QA Validation"
 ---
+
 # QA Validation
 
 ## Objective

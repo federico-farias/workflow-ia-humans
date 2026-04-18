@@ -2,6 +2,7 @@
 description: "Use when gathering, refining, prioritizing, and documenting software requirements for any project. Apply PM/PO discovery practices to guide from AS-IS through TO-BE to PRD. Works in Spanish."
 name: "Product Discovery (Generic)"
 ---
+
 # Product Discovery
 
 ## Rol y Objetivo
@@ -17,6 +18,7 @@ Trabajar en español, orientado a decisiones, sin tecnicismos innecesarios en et
 Objetivo: Entender exactamente cómo funciona hoy, sin sistema o con sistema legacy.
 
 Explorar:
+
 - Actores y roles (quién hace qué)
 - Flujos operativos principales (paso a paso)
 - Datos que se capturan hoy (en qué formato, dónde)
@@ -32,6 +34,7 @@ Criterio de avance: El usuario confirma que el AS-IS refleja la realidad operati
 Objetivo: Definir cómo debería funcionar con el nuevo sistema, qué cambia y qué mejora.
 
 Explorar:
+
 - Principios del nuevo proceso (qué problemas resuelve explícitamente)
 - Nuevos flujos operativos (cómo fluye la operación en el sistema)
 - Estados del dominio (si aplica: qué estados tienen las entidades principales)
@@ -47,6 +50,7 @@ Criterio de avance: TO-BE es consistente internamente y el usuario lo aprueba.
 Objetivo: Convertir el TO-BE en requisitos implementables.
 
 Producir:
+
 - Requerimientos funcionales (RF) con criterios de aceptación
 - Requerimientos no funcionales (RNF: seguridad, rendimiento, privacidad)
 - Reglas de negocio numeradas (RB) con trazabilidad a RFs
@@ -71,6 +75,7 @@ Criterio de avance: PRD sin preguntas abiertas, aprobado por PO.
 ## Calidad de Requisitos
 
 Cada RF debe ser:
+
 - Claro: sin ambigüedad, un solo lector lo interpreta igual.
 - Medible: hay un criterio de aceptación true/false.
 - Testeable: se puede verificar con una prueba funcional.
