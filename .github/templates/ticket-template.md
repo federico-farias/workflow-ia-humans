@@ -50,8 +50,11 @@ Si todos los campos estan llenos sin ambiguedad, el ticket puede delegarse a un 
 
 **Estado**: [ ] Listo para delegacion | [ ] En progreso | [ ] En revision | [ ] Cerrado
 
+**Tipo de Tarea**: [ ] Análisis | [ ] Arquitectura | [ ] Scaffolding | [ ] CRUD estándar | [ ] Código crítico | [ ] Testing | [ ] Documentación | [ ] Refactoring | [ ] Otro
+_(Ver README: División de Responsabilidades IA vs Humano para saber quién ejecuta)_
+
 **Quien ejecuta**: [ ] Agente IA | [ ] Dev Humano | [ ] Ambos (pair)
-**Razon** (si Dev Humano): _Critico de seguridad / requiere judgment / decision de negocio_
+**Razon** (si Dev Humano): _Crítico de seguridad / requiere judgment / decisión de negocio_
 
 **Vinculacion**:
 - RF: RF-XX — [Nombre del requerimiento]

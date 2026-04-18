@@ -27,6 +27,28 @@ graph LR
 - **Ciclos cortos de validación**: IA propone, humano decide, iteran rápido.
 - **Roles explícitos**: IA automatiza; humano valida negocio; dev implementa; QA asegura calidad.
 
+## División de Responsabilidades: IA vs Humano
+
+Esta matriz define quién hace qué para maximizar automatización en IA y liberar a humanos para decisiones de negocio:
+
+| Tipo de Tarea                           | IA                  | Dev Humano  | PO/Humano           | Notas                                                       |
+|-----------------------------------------|---------------------|-------------|---------------------|-------------------------------------------------------------|
+| Análisis / Exploración                  | ✅ Lidera           | 🔍 Valida    | 🔍 Valida           | IA explora sin restricción, humano confirma contra realidad |
+| Identificación de reglas de negocio     | ✅ Extrae           | 🔍 Valida    | 🔄 Decide           | IA identifica patrones, PO confirma qué es vinculante       |
+| Arquitectura técnica                    | ✅ Propone opciones | 🔄 Colabora  | 🔄 Decide trade-off | IA presenta alternativas, equipo elige por restricciones    |
+| Código scaffolding / boilerplate        | ✅ Genera           | 🔍 Revisa    | —                   | IA genera estructura base, dev refina y personaliza         |
+| Código CRUD estándar                    | ✅ Genera           | 🔍 Revisa    | —                   | IA implementa, dev valida contra criterios                  |
+| Código crítico (auth, pagos, seguridad) | 🤝 Asiste           | ✅ Lidera    | —                   | Dev toma decisiones clave, IA ayuda con patrones            |
+| Generación de tests unitarios           | ✅ Genera casos     | 🔍 Revisa    | —                   | IA propone cobertura, dev valida lógica                     |
+| Documentación                           | ✅ Genera borrador  | 🔍 Revisa    | 🔄 Alinea           | IA crea drafts con el contexto, humano valida y ajusta      |
+| Refactoring                             | ✅ Propone          | 🔍 Valida    | —                   | IA analiza deuda, dev ejecuta y prueba                      |
+| Decisión de UX / Marca                  | ❌ No decide        | 🔍 Participa | ✅ Decide           | Solo humano valida experiencia de usuario                   |
+| Validación de reglas críticas           | ❌ No valida        | 🔍 Verifica  | ✅ Aprueba          | PO aprueba, dev verifica en código, IA asiste               |
+
+**Simbología**: ✅ = Lidera/Decide | 🔄 = Colabora | 🔍 = Valida | ❌ = No participa
+
+**Beneficio operativo**: cada ticket usa una "Tipo de Tarea" (ver `.github/templates/ticket-template.md`) que mapea a esta matriz → así sabes de entrada si delegas a IA o requiere humano.
+
 ## Modos operativos (tipo .env)
 
 Este repositorio soporta dos modos de operación mediante el archivo `.workflow-mode.env` en la raíz:
