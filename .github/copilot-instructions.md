@@ -3,9 +3,35 @@
 Este workspace utiliza un workflow estructurado de desarrollo de software guiado por IA.
 Responde siempre en español salvo que el usuario escriba en inglés.
 
+## Selector de Modo Operativo
+
+Antes de aplicar cualquier flujo, leer `.workflow-mode.env` en la raíz del repo.
+
+Valores permitidos:
+
+- `WORKFLOW_MODE=WORKFLOW_TOOLING`: modo metaworkflow para diseñar, refinar o corregir el workflow (instrucciones, templates, playbooks, estados del propio sistema de trabajo).
+- `WORKFLOW_MODE=PROJECT_EXECUTION`: modo ejecución para usar el workflow y llevar un proyecto por fases (Kickoff a Despliegue).
+
+Regla de fallback:
+
+- Si `.workflow-mode.env` no existe, asumir `PROJECT_EXECUTION`.
+
+Comportamiento por modo:
+
+- En `WORKFLOW_TOOLING`, no forzar onboarding de proyecto ni avance de fases de producto; priorizar cambios al sistema de trabajo y su documentación.
+- En `PROJECT_EXECUTION`, seguir el flujo completo por fases con archivo de estado activo.
+
 ## Primera Acción en Cada Sesión
 
-Leer primero el archivo de estado correspondiente a la topología del repo:
+1) Leer `.workflow-mode.env`.
+
+2) Si el modo es `WORKFLOW_TOOLING`:
+
+- Tratar este repo como sistema a mejorar.
+- Usar los artefactos del workflow como fuente de verdad.
+- Si existe `SYSTEM_STATE.md` o `PROJECT_STATE.md`, usarlo para trazabilidad de cambios del workflow.
+
+3) Si el modo es `PROJECT_EXECUTION`, leer primero el archivo de estado correspondiente a la topología del repo:
 
 - Si existe `SYSTEM_STATE.md`, leer ese archivo (repo orquestador global).
 - Si no existe `SYSTEM_STATE.md`, leer `PROJECT_STATE.md` (repo local/monorepo).
@@ -31,6 +57,8 @@ No avanzar de fase si hay decisiones abiertas sin respuesta del humano.
 | "¿en qué estamos?" / "status"           | Reportar fase, artefactos y próxima acción desde archivo de estado activo                         |
 | "siguiente fase"                        | Verificar criterios de salida, actualizar archivo de estado activo, iniciar siguiente fase        |
 | "revisemos" / "validemos"               | Activar QA validation instructions sobre el artefacto en cuestión                                 |
+| "modo workflow" / "refinar workflow"    | Cambiar a `WORKFLOW_TOOLING` en `.workflow-mode.env` y operar en metaworkflow                    |
+| "modo proyecto" / "ejecutar proyecto"    | Cambiar a `PROJECT_EXECUTION` en `.workflow-mode.env` y operar por fases                          |
 
 ## Reglas de Colaboración
 
